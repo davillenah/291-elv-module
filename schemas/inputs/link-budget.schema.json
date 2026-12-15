@@ -1,0 +1,201 @@
+{
+ "title": "Inputs of link-budget",
+ "type": "object",
+ "properties": {
+  "devices": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "power_w": {
+      "type": "number"
+     },
+     "switch": {
+      "type": "string"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "power_w",
+     "switch",
+     "tag"
+    ]
+   }
+  },
+  "fibres": {
+   "type": "object",
+   "properties": {
+    "source": {
+     "type": "string"
+    },
+    "types": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "attenuation_db_km": {
+        "type": "number"
+       },
+       "name": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "attenuation_db_km",
+       "name"
+      ]
+     }
+    }
+   },
+   "required": [
+    "source",
+    "types"
+   ],
+   "additionalProperties": false
+  },
+  "links": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "connectors": {
+      "type": "number"
+     },
+     "fibre": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "splices": {
+      "type": "number"
+     },
+     "tag": {
+      "type": "string"
+     },
+     "transceiver": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "connectors",
+     "fibre",
+     "length_m",
+     "splices",
+     "tag",
+     "transceiver"
+    ]
+   }
+  },
+  "losses": {
+   "type": "object",
+   "properties": {
+    "connector_db": {
+     "type": "number"
+    },
+    "safety_margin_db": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    },
+    "splice_db": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "connector_db",
+    "safety_margin_db",
+    "source",
+    "splice_db"
+   ],
+   "additionalProperties": false
+  },
+  "switches": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "poe_budget_w": {
+        "type": "number"
+       },
+       "poe_ports": {
+        "type": "number"
+       },
+       "tag": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "poe_budget_w",
+       "poe_ports",
+       "tag"
+      ]
+     }
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "items",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "transceivers": {
+   "type": "object",
+   "properties": {
+    "source": {
+     "type": "string"
+    },
+    "types": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rx_sensitivity_dbm": {
+        "type": "number"
+       },
+       "tx_min_dbm": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "name",
+       "rx_sensitivity_dbm",
+       "tx_min_dbm"
+      ]
+     }
+    }
+   },
+   "required": [
+    "source",
+    "types"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "devices",
+  "fibres",
+  "links",
+  "losses",
+  "switches",
+  "transceivers"
+ ],
+ "additionalProperties": false
+}

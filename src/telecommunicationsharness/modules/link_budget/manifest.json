@@ -1,0 +1,15 @@
+{
+  "id": "link-budget",
+  "version": "1.0.0",
+  "title": "Fibre link and PoE budgets (ELV-MC-01)",
+  "question": "Does every fibre link keep a positive margin between the power budget of its transceivers and its losses, and does every switch supply the PoE power and ports its devices need?",
+  "covers": "point-to-point fibre links: fibre attenuation by length, connector and splice losses and a safety margin, all declared; PoE as the sum of the declared device powers against the declared budget and port count of each switch",
+  "entry_point": "telecommunicationsharness.modules.link_budget.module:LinkBudgetModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Cableado", "ELV-MC-01_Presupuesto_optico_y_PoE"],
+    "en": ["01_Cabling", "ELV-MC-01_Fibre_and_PoE_Budgets"]
+  },
+  "requires": [],
+  "publishes": ["telecom.fibre_links", "telecom.poe_budget"]
+}

@@ -1,0 +1,29 @@
+{
+ "fibres": {"source": "hoja de datos del cable (valores ficticios del ejemplo)", "types": [
+  {"name": "OS2 a 1310 nm", "attenuation_db_km": 0.4},
+  {"name": "OM4 a 850 nm", "attenuation_db_km": 3.0}
+ ]},
+ "transceivers": {"source": "hoja de datos de los módulos (valores ficticios del ejemplo)", "types": [
+  {"name": "LX 10 km", "tx_min_dbm": -9.5, "rx_sensitivity_dbm": -20},
+  {"name": "SR 300 m", "tx_min_dbm": -5, "rx_sensitivity_dbm": -12}
+ ]},
+ "losses": {"connector_db": 0.5, "splice_db": 0.1, "safety_margin_db": 3.0, "source": "criterio de diseño del ejemplo"},
+ "links": [
+  {"tag": "FO-01", "fibre": "OS2 a 1310 nm", "transceiver": "LX 10 km", "length_m": 2400, "connectors": 4, "splices": 6},
+  {"tag": "FO-02", "fibre": "OM4 a 850 nm", "transceiver": "SR 300 m", "length_m": 180, "connectors": 2, "splices": 0},
+  {"tag": "FO-03", "fibre": "OM4 a 850 nm", "transceiver": "SR 300 m", "length_m": 260, "connectors": 4, "splices": 2}
+ ],
+ "switches": {"source": "hoja de datos de los switches (valores ficticios del ejemplo)", "items": [
+  {"tag": "SW-01", "poe_budget_w": 370, "poe_ports": 24},
+  {"tag": "SW-02", "poe_budget_w": 120, "poe_ports": 8}
+ ]},
+ "devices": [
+  {"tag": "CAM-01", "switch": "SW-01", "power_w": 12.95},
+  {"tag": "CAM-02", "switch": "SW-01", "power_w": 12.95},
+  {"tag": "AP-01", "switch": "SW-01", "power_w": 25.5},
+  {"tag": "CAM-03", "switch": "SW-02", "power_w": 25.5},
+  {"tag": "CAM-04", "switch": "SW-02", "power_w": 25.5},
+  {"tag": "AP-02", "switch": "SW-02", "power_w": 25.5},
+  {"tag": "AP-03", "switch": "SW-02", "power_w": 51}
+ ]
+}

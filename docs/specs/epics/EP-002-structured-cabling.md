@@ -1,5 +1,5 @@
 # EP-002 Structured cabling
-Harness: `291-elv-module` · Priority: 1 · Status: open
+Harness: `291-elv-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Design the cabling of the building.
@@ -15,7 +15,7 @@ What belongs to another harness: it is reached only through the communication co
 ## Stories
 - [ ] Research of the discipline.
 - [ ] `outlet-layout` module.
-- [ ] `cabling-sizing` module.
+- [x] `link-budget` module, the fibre budget of `cabling-sizing` with the PoE balance of the switches (CHG-001 keeps what is open).
 
 ## Source in EPC-291
 none: written for this harness. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

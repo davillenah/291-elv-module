@@ -1,0 +1,11 @@
+{
+ "id": "example-campus-network",
+ "discipline": "telecommunications",
+ "system_type": "industrial",
+ "modules": [
+  "link-budget"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

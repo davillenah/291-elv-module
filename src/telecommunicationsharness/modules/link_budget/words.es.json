@@ -1,0 +1,12 @@
+{
+ "link_header": "| **Enlace** | **Fibra y transceptor** | **Longitud (m)** | **Conectores / empalmes** | **Pérdida (dB)** | **Presupuesto (dB)** | **Margen (dB)** | **Resultado** |",
+ "poe_header": "| **Switch** | **Demanda / presupuesto PoE (W)** | **Puertos usados / PoE** | **Reserva (W)** | **Resultado** |",
+ "ok": "cumple",
+ "fail": "no cumple",
+ "matters": {
+  "link": "El enlace {tag} queda con un margen de {margin} dB: hace falta un transceptor de mayor alcance, menos conexiones o un recorrido más corto.",
+  "power": "El switch {tag} debe entregar {demand} W de PoE y su presupuesto es de {budget} W: hace falta repartir los equipos o un switch mayor.",
+  "ports": "El switch {tag} alimenta {used} equipos y tiene {ports} puertos PoE."
+ },
+ "no_matters": "Sin asuntos abiertos: todos los enlaces y los switches cumplen."
+}

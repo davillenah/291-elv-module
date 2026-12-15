@@ -1,0 +1,12 @@
+{
+ "link_header": "| **Link** | **Fibre and transceiver** | **Length (m)** | **Connectors / splices** | **Loss (dB)** | **Budget (dB)** | **Margin (dB)** | **Result** |",
+ "poe_header": "| **Switch** | **PoE demand / budget (W)** | **Ports used / PoE** | **Reserve (W)** | **Result** |",
+ "ok": "meets",
+ "fail": "fails",
+ "matters": {
+  "link": "Link {tag} is left with a margin of {margin} dB: a longer-reach transceiver, fewer connections or a shorter route is needed.",
+  "power": "Switch {tag} must deliver {demand} W of PoE and its budget is {budget} W: the devices must be split or a larger switch chosen.",
+  "ports": "Switch {tag} feeds {used} devices and has {ports} PoE ports."
+ },
+ "no_matters": "No open matters: every link and every switch meets."
+}
